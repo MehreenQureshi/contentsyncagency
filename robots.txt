@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://contentsyncagency-silk.vercel.app/sitemap.xml
