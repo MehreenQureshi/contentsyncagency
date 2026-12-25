@@ -1,3 +1,0 @@
-User-agent: *
-Allow: /
-Sitemap: https://web-mehreen.vercel.app/sitemap.xml
